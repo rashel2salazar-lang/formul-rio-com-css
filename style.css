@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+
+/* detertemina o tamanho da caixa*/
+*{
+
+    margin: 0%;
+    padding: 0%;/* para deixa a tela sem margem*/
+    box-sizing: border-box;
+    /*ele vai ter a largura e altura que eu vou querer*/ 
+}
+body{
+    /*ele parte mae do css,meche com todo o corpo da html*/
+    display: flex;/* ele vai ativar o modelo flex box */
+    justify-content: center;/*ele esta deixando em uma posiçao*/
+    align-items: center;
+    min-height: 100vh;/* deixou no centro sem ficar jutandoque lugar vai esta as informaçoes*/
+    background-image: url(./formulario/imagens/wallpaper.jpg);
+    background-size: cover;/* ele pega imagem e atapita no tamanho da tela */
+    background-position: center;
+    font-family: "Indie Flower", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.container{
+    /* ele mostra o desing do conteine que e o quadrado , a letra esta no body*/
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255,255, .2);
+    border-radius: 10px;
+    color: #fff;
+    padding: 30px 40px;
+    box-shadow: 0 0 10px rgba(0,0,0, .2);  /*e a sombra o .2 mostra o tanto da tranparencia da sombra*/
+    backdrop-filter: blur(50px);  
+    /* deixa ele com o fundo do quadrado tramarente */ 
+}
+.container h1{
+    /*aqui chamamos somente a mudaça do h1 entao especificamos ele enciima*/
+text-align: center;
+font-size: 2em;
+
+}
+/*position relative muda a posiçao do elemento de acordo com minha necessidade*/
+.caixa-botao{
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+    position: relative;   
+}
+.caixa-botao input{
+    /* mechemos com o input do caixa-botao*/ 
+    width: 100%;
+    height: 100%;
+    background-color:transparent; /* colocamos o caixa transparente*/
+    border: 2px solid;
+    border-radius: 40px;
+    outline: none;/* ele retira a linha que esta enbota do input*/
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+}
+.caixa-botao input::placeholder{
+    /*aqui meche :: especimos oque queremos mecher no input , ou lembra como mechemos com as pasta em imagem" . primeira pasta .. segunda pasta */
+    color: #686767;
+} 
+/*agora vamos deixar ele dentro da caixa o incone */
+.caixa-botao i{
+    position: absolute;/* ele esta colocando na mesma linha , position ele direciona onde queremos*/
+    right:20px;/* ele e o quadrado ele esta jogando para um canto lembra do quadrado*/
+    top: 25%;
+    font-size: 20px;
+
+
+}
+.lembrar-senha{
+
+    display:flex;
+    justify-content:space-between;/*ele vai deixar uma espasamneto entre as linha*/
+}
+/* ele muda com a cor do chekbox*/
+.lembrar-senha label input{
+
+    margin-right: 5px;
+    accent-color: #fff; 
+}
+.lembrar-senha a{
+    /* ele esta ,mudando o a */
+    text-decoration: none;
+    color: #fff
+
+}
+.lembrar-senha a:hover{
+    text-decoration:underline;
+    /*coloca uma andelane uma linha embaixo do esqueci a senha*/
+
+
+}
+.login{
+    /*  meche com o quadrado do loginho*/
+    width: 100%;
+    height: 50px;
+    background-color: #fff;
+    border: none;
+    border-radius: 40px;
+    font-size: 1em;
+    color: #333;
+    font-weight: 600; /* meche com a fonte se mais forte ou fraca*/
+    box-shadow: 0 0 10px rgba(0,0,0, .1);
+    margin-top: 20px;
+    cursor: pointer;/* muda o mause em mauncinha*/
+
+
+}
+/* hover ele quando passar o mause por cima e mudar o comportamento e fica com cor que voce quer ou deixar tramparente da comando para quando para esse cetor e ficar de uma jeito que eu quero */
+
+.login:hover{
+    background-color: transparent;
+    border: 2px solid rgba(255 ,255,255,.2);
+    color: #fff;
+    transition: 0.5s; /* deixa a  velocidade do botao para ficar tranparente*/
+}
+.registro{
+    /* ele esta na parte de cadastra , mechendo com ele */
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px; 
+}
+.registro a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+}
+.registro :hover{
+    text-decoration:underline;
+    
+}
